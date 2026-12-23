@@ -13,7 +13,7 @@
 - 🎯 **Goal:** To become a skilled Data Analyst  
 
 ### 💻 Technologies & Tools  
-- Python 🐍 | Pandas | NumPy | SQL | Excel | Power BI | Tableau  
+- Python 🐍 | SQL | Excel | Power BI 
 
 ### 📫 Connect With Me  
 - [GitHub](https://github.com/Vandana)  
